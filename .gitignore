@@ -1,0 +1,82 @@
+﻿# ============================================================
+# DATA FILES
+# ============================================================
+
+# Raw DataCo files should remain local
+Data/Raw/*
+DataCoSupplyChainDataset.csv
+DescriptionDataCoSupplyChain.csv
+tokenized_access_logs.csv
+
+# Reproducible generated data outputs
+Data/Outputs/*.parquet
+Data/Outputs/*.xlsx
+Data/Outputs/*.pkl
+Data/Outputs/*.pickle
+
+# Compressed files
+*.zip
+*.7z
+*.tar
+*.gz
+
+
+# ============================================================
+# JUPYTER
+# ============================================================
+
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+
+# ============================================================
+# PYTHON
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+
+
+# ============================================================
+# ENVIRONMENTS AND LOCAL CONFIGURATION
+# ============================================================
+
+.env
+.env.*
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+
+
+# ============================================================
+# IDE FILES
+# ============================================================
+
+.vscode/
+.idea/
+
+
+# ============================================================
+# OPERATING-SYSTEM FILES
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ============================================================
+# TEMPORARY FILES
+# ============================================================
+
+*.log
+*.tmp
+*.temp
+*.bak
+~$*

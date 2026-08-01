@@ -1,0 +1,54 @@
+field_or_group,availability,treatment,rationale
+Days for shipping (real),Post-outcome,Exclude,Actual shipping duration is known only after fulfillment.
+Delivery Status,Direct outcome,Exclude,"Directly identifies whether an order was late, on time, canceled, or shipped early."
+Late_delivery_risk,Target,Target only,Binary prediction target and never used as a model input.
+shipping date (DateOrders),Post-order actual timestamp,Exclude,Represents the actual shipment timestamp and is not reliably available at order creation.
+Order Status,Potentially post-order,Exclude,Can change after order placement and may reveal downstream fulfillment or fraud outcomes.
+Customer Email,Personal identifier,Exclude,Personal information with no generalizable predictive value.
+Customer Fname,Personal identifier,Exclude,Customer name is unnecessary for prediction.
+Customer Lname,Personal identifier,Exclude,Customer name is unnecessary for prediction.
+Customer Password,Sensitive / constant,Exclude,Sensitive credential-like field that is also constant in the dataset.
+Customer Street,Fine-grained personal geography,Exclude,Exact street information is unnecessary and creates privacy and memorization concerns.
+Customer Zipcode,Fine-grained personal geography,Exclude,"Fine-grained location, identifier-like behavior, and several missing values."
+Customer Id,Customer identifier,Exclude,Would allow the model to memorize individual customers.
+Order Customer Id,Customer identifier,Exclude,Duplicates customer identity and would encourage memorization.
+Order Id,Order identifier,Grouping only,Used to construct one row per order and verify uniqueness; not used as a predictor.
+Order Item Id,Order-item identifier,Count only,Used only to count item rows within each order; the identifier itself is not modeled.
+Product Image,URL / product identifier,Exclude,Image URL is not a meaningful structured predictor and can identify individual products.
+Product Description,Completely missing,Exclude,Contains no usable observations.
+Product Status,Constant,Exclude,Contains no variation in this dataset.
+Customer City,Fine-grained customer geography,Exclude primary model,High-cardinality location that is more specific than the retained state and country fields.
+Order City,High-cardinality destination geography,Exclude primary model,Destination region and country provide more generalizable geographic context.
+Order State,High-cardinality destination geography,Exclude primary model,More granular and less generalizable than destination region and country.
+Order Zipcode,Sparse fine-grained geography,Exclude,Mostly missing and too geographically specific for the primary model.
+Product Name,Product-specific category,Exclude primary model,Can encourage product memorization; broader category and department information are retained.
+Type,Order-time transaction information,Include,Transaction or payment type is known when the order is created.
+Days for shipment (scheduled),Order-time shipping plan,Include,Scheduled delivery window is known at the prediction point.
+Shipping Mode,Order-time shipping plan,Include,Planned service level is known when the order is created.
+Customer Segment,Order-time customer characteristic,Include,Broad customer segment is available without identifying the individual customer.
+Customer State,General customer geography,Include,Provides regional context while avoiding exact address information.
+Customer Country,General customer geography,Include,Provides broad geographic context.
+Market,Destination market,Include,Broad destination market is available when the order is placed.
+Order Country,Destination geography,Include,Destination country is known at order creation and retained with categorical handling.
+Order Region,Destination geography,Include,Broad destination region is known at order creation.
+order date (DateOrders),Order-time timestamp,Engineer,"Used to create year, month, quarter, weekday, hour, and weekend features."
+Latitude,Order-time store geography,Include with caution,Store-location coordinate available at order time; retained as numeric geographic context.
+Longitude,Order-time store geography,Include with caution,Store-location coordinate available at order time; retained as numeric geographic context.
+Order Item Quantity,Order-time item information,Aggregate,Summed to create total order quantity.
+Sales,Order-time financial information,Aggregate,Summed to create gross order sales.
+Order Item Discount,Order-time financial information,Aggregate,Summed to create total order discount.
+Order Item Discount Rate,Order-time financial information,Aggregate,Averaged across the order's item rows.
+Order Item Product Price,Order-time product information,Aggregate,Averaged to represent the order's typical product price.
+Order Item Profit Ratio,Order-time financial information,Aggregate,"Averaged across item rows, subject to later redundancy review."
+Order Item Total,Order-time financial information,Aggregate,Summed to create the net order total after discounts.
+Order Profit Per Order,Order-time financial information,Aggregate and review,Aggregated as an order-profit feature and later checked for redundancy.
+Benefit per order,Duplicate financial information,Exclude redundant field,Identical to Order Profit Per Order across all raw rows.
+Product Card Id,Product code,Aggregate,Used only to count distinct products within an order.
+Category Id,Category code,Aggregate,Used only to count distinct product categories within an order.
+Department Id,Department code,Aggregate,Used only to count distinct departments within an order.
+Category Name,Order-time product category,Aggregate,Used to identify the dominant category within an order.
+Department Name,Order-time department category,Aggregate,Used to identify the dominant department within an order.
+Sales per customer,Order-time financial information,Exclude redundant field,Overlaps with retained item-total information and is not needed in the primary aggregation.
+Order Item Cardprod Id,Product code,Exclude redundant code,Parallel product code; Product Card Id is used for the distinct-product count.
+Product Category Id,Category code,Exclude redundant code,Parallel category code; Category Id is used for the distinct-category count.
+Product Price,Product financial information,Exclude redundant field,Order Item Product Price is retained for the order-level price aggregation.

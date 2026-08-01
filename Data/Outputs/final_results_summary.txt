@@ -1,0 +1,36 @@
+FINAL WORKING RESULTS
+
+Data
+- Raw order-item rows: 180,519
+- Distinct orders: 65,752
+- Order-level late-risk rate: 54.82%
+
+Methodology
+- Unit of analysis: one row per order
+- Split: chronological 70% train / 15% validation / 15% test
+- Final model: Histogram Gradient Boosting with retained time-aware tuned parameters
+- Threshold selected using validation data: 0.47
+
+Final held-out test performance
+- Accuracy: 71.51%
+- Precision: 84.04%
+- Recall: 59.56%
+- Specificity: 86.15%
+- Balanced accuracy: 72.85%
+- F1 score: 0.6971
+- ROC-AUC: 0.7694
+- PR-AUC: 0.8350
+- Review workload: 39.01%
+
+Business interpretation
+- Late-risk orders per 100 reviewed: 84.04
+- Baseline late-risk orders per 100 random reviews: 55.05
+- Lift over random review: 1.53x
+- Late-risk orders captured: 59.56%
+
+Primary limitation
+- The global threshold behaves unevenly across shipping modes and captures only
+  2.05% of late-risk Standard Class orders.
+
+Recommended use
+- Deploy only as a capacity-based decision-support queue with human oversight.

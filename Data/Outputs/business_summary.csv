@@ -1,0 +1,17 @@
+business_metric,value,unit
+Held-out test orders,9863.0,orders
+Actual late-risk orders,5430.0,orders
+Orders flagged for review,3848.0,orders
+Orders left outside review queue,6015.0,orders
+Review workload,39.0144986312481,percent of orders
+Review reduction versus reviewing all orders,60.98550136875189,percent
+Late-risk orders captured,3234.0,orders
+Late-risk orders missed,2196.0,orders
+Late-risk capture rate,59.55801104972376,percent
+Late-risk orders per 100 model-reviewed orders,84.04365904365905,orders per 100 reviews
+Late-risk orders per 100 random reviews,55.054243130893234,orders per 100 reviews
+Additional late-risk orders per 100 reviews,28.989415912765814,orders per 100 reviews
+Expected late-risk orders under random review,2118.487275676772,expected orders
+Additional late-risk orders found versus random,1115.5127243232282,expected orders
+Precision lift over random review,1.5265609744891515,times random yield
+Reviews required per late-risk order captured,1.1898577612863328,reviews

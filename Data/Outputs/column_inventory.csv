@@ -1,0 +1,54 @@
+column,dtype,non_null_count,missing_count,missing_percent,unique_count
+Product Description,float64,0,180519,100.0,1
+Order Zipcode,float64,24840,155679,86.23967560201419,610
+Customer Lname,object,180511,8,0.0044316664727812585,1110
+Customer Zipcode,float64,180516,3,0.001661874927292972,996
+Order Item Id,int64,180519,0,0.0,180519
+order date (DateOrders),object,180519,0,0.0,65752
+Order Id,int64,180519,0,0.0,65752
+shipping date (DateOrders),object,180519,0,0.0,63701
+Benefit per order,float64,180519,0,0.0,21998
+Order Profit Per Order,float64,180519,0,0.0,21998
+Customer Id,int64,180519,0,0.0,20652
+Order Customer Id,int64,180519,0,0.0,20652
+Latitude,float64,180519,0,0.0,11250
+Customer Street,object,180519,0,0.0,7458
+Longitude,float64,180519,0,0.0,4487
+Order City,object,180519,0,0.0,3597
+Sales per customer,float64,180519,0,0.0,2927
+Order Item Total,float64,180519,0,0.0,2927
+Order State,object,180519,0,0.0,1089
+Order Item Discount,float64,180519,0,0.0,1017
+Customer Fname,object,180519,0,0.0,782
+Customer City,object,180519,0,0.0,563
+Sales,float64,180519,0,0.0,193
+Order Country,object,180519,0,0.0,164
+Order Item Profit Ratio,float64,180519,0,0.0,162
+Order Item Cardprod Id,int64,180519,0,0.0,118
+Product Card Id,int64,180519,0,0.0,118
+Product Image,object,180519,0,0.0,118
+Product Name,object,180519,0,0.0,118
+Order Item Product Price,float64,180519,0,0.0,75
+Product Price,float64,180519,0,0.0,75
+Category Id,int64,180519,0,0.0,51
+Product Category Id,int64,180519,0,0.0,51
+Category Name,object,180519,0,0.0,50
+Customer State,object,180519,0,0.0,46
+Order Region,object,180519,0,0.0,23
+Order Item Discount Rate,float64,180519,0,0.0,18
+Department Id,int64,180519,0,0.0,11
+Department Name,object,180519,0,0.0,11
+Order Status,object,180519,0,0.0,9
+Days for shipping (real),int64,180519,0,0.0,7
+Market,object,180519,0,0.0,5
+Order Item Quantity,int64,180519,0,0.0,5
+Type,object,180519,0,0.0,4
+Days for shipment (scheduled),int64,180519,0,0.0,4
+Delivery Status,object,180519,0,0.0,4
+Shipping Mode,object,180519,0,0.0,4
+Customer Segment,object,180519,0,0.0,3
+Late_delivery_risk,int64,180519,0,0.0,2
+Customer Country,object,180519,0,0.0,2
+Customer Email,object,180519,0,0.0,1
+Customer Password,object,180519,0,0.0,1
+Product Status,int64,180519,0,0.0,1

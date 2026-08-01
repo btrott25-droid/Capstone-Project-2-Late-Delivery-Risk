@@ -1,0 +1,9 @@
+metric,value
+rows,180519.0
+columns,53.0
+exact_duplicate_rows,0.0
+total_missing_cells,336209.0
+missing_cell_rate,0.035140711159134766
+memory_mb,333.66007804870605
+numeric_columns,29.0
+non_numeric_columns,24.0

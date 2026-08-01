@@ -1,0 +1,21 @@
+section,metric,value,display_value
+Data,Raw order-item rows,180519.0,"180,519"
+Data,Distinct orders,65752.0,"65,752"
+Data,Order-level late-risk rate,0.5482418785740357,54.82%
+Methodology,Training rows,46026.0,"46,026"
+Methodology,Validation rows,9863.0,"9,863"
+Methodology,Held-out test rows,9863.0,"9,863"
+Methodology,Selected threshold,0.47,0.47
+Test Performance,Accuracy,0.7150968265233701,71.51%
+Test Performance,Precision,0.8404365904365905,84.04%
+Test Performance,Recall,0.5955801104972376,59.56%
+Test Performance,Specificity,0.8614933453643131,86.15%
+Test Performance,Balanced accuracy,0.7285367279307753,72.85%
+Test Performance,F1 score,0.697133002802328,0.6971
+Test Performance,ROC-AUC,0.7694445102215552,0.7694
+Test Performance,PR-AUC,0.8350191717229782,0.8350
+Business Impact,Review workload,0.390144986312481,39.01%
+Business Impact,Late-risk orders per 100 reviewed,84.04365904365905,84.04
+Business Impact,Late-risk orders per 100 random reviews,55.054243130893234,55.05
+Business Impact,Lift over random review,1.5265609744891515,1.53×
+Business Impact,Late-risk capture rate,59.55801104972376,59.56%

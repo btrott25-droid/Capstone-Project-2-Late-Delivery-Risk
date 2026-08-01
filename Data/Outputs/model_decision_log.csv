@@ -1,0 +1,11 @@
+decision_area,decision,rationale,limitation_or_follow_up
+Unit of analysis,One row per order,Aligns the model with the operational review decision and prevents multi-item orders from being overweighted.,Aggregation compresses some item-level detail.
+Prediction point,Order creation after order details and the initial shipping plan are known,Supports proactive review before the delivery outcome occurs.,Requires all selected features to be available at that prediction point.
+Leakage control,"Exclude delivery outcomes, post-order information, direct identifiers, and redundant outcome-related fields",Prevents unrealistically strong performance and protects customer privacy.,Planned shipping service remains strongly associated with the target.
+Validation design,"Chronological 70% train, 15% validation, and 15% test split",Better represents scoring future orders than a random split.,Future deployment still requires drift monitoring.
+Final model,Histogram Gradient Boosting classifier,Produced the strongest overall validation ranking performance with efficient runtime.,Uses retained time-aware tuned parameters; the tuning search was not rerun in the final execution.
+Operating threshold,Fixed probability threshold of 0.47,Selected on validation data to produce review workload near 40%.,"The appropriate production threshold depends on staffing, costs, and intervention capacity."
+Test-set governance,Use the chronological test set once for final evaluation,Preserves an unbiased estimate of final generalization performance.,Post-test diagnostics were not used to revise the model or threshold.
+Deployment role,Decision-support and risk-ranking queue,The model efficiently concentrates late risk within a smaller review workload.,Human operations staff retain final authority.
+Shipping-mode policy,Monitor performance and consider future shipping-mode-specific policies,The global threshold behaves substantially differently across shipping modes.,Only 2.05% of late-risk Standard Class orders are captured at the current threshold.
+Financial interpretation,Treat cost results as hypothetical sensitivity scenarios,The dataset does not contain verified review costs or intervention effectiveness.,"A pilot must measure realized costs, outcomes, and intervention success."
